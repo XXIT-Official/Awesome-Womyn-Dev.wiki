@@ -1,1 +1,1 @@
-Welcome to the Awesome-Womyn-Dev wiki!
+- [How to contribute to this project?](https://github.com/XXIT-Official/Awesome-Womyn-Dev/wiki/How-to-Contribute%3F-:-Awesome-Womyn-Dev에-기여하기)
