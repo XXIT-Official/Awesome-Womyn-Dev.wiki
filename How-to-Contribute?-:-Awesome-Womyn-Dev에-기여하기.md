@@ -81,3 +81,6 @@ fork 한 저장소로 가면 새로 만든 브랜치에 반영한 내용을 pull
 ⚠️ 주의 : **upstream/master ← 자신의 브랜치** 꼭 확인해주세요
 
 ![](https://github.com/daheenallwhite/Awesome-Womyn-Dev/blob/myBranch/images/6-PR-Direction.png?raw=true)
+
+### Pull Request 관련 참고
+[git 초보를 위한 풀리퀘스트(pull request) 방법](https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story/)
